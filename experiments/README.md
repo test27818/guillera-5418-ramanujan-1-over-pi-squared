@@ -19,10 +19,10 @@ The exploratory programs use NumPy, SymPy, python-flint, C++17 with OpenMP and S
 
 在六次簇的稠密环面上取 $x_i=X_i^6/(6\psi M)$，其中 $M=\prod X_i$。则 $\sum x_i=1,\ \prod x_i=t=z_*/6^6$。把最后两个数合并为 $b=x_5+x_6$，令 $\lambda=x_1x_2x_3x_4 b^2$。分开它们需要开方
 
-$$
+```math
  x_{5,6}=\frac b2(1\pm\sqrt{1-4t/\lambda}),\qquad
  (4t)^{-1}=-5971968000 .
-$$
+```
 
 一种办法是先在 $\lambda$ 变化时寻找有理曲线族，使此根号在曲线族的参数域中分裂。
 

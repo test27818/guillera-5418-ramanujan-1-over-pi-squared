@@ -8,7 +8,7 @@ This AI-assisted manuscript is open for independent review. It has not been peer
 
 $$
 \sum_{n=0}^{\infty}
-\frac{(6n)!}{(n!)^6}\,
+\frac{(6n)!}{(n!)^6}
 \frac{(-1)^n(5418n^2+693n+29)}{6^{6n}80^{3n}}
 =\frac{128\sqrt{5}}{\pi^2}.
 $$
@@ -17,13 +17,13 @@ $$
 
 This repository studies **Jesús Guillera’s 2003 conjecture, equation (2–4)**, also listed as **DPVZ Table 2.10, entry 13**. Its identifiers are **5418n^2 + 693n + 29**, **z = −1/512000 = −1/80³**, and **128√5/π²**. The full manuscript is in Chinese. The overview and reproduction instructions are in both English and Chinese.
 
-For readers searching by hypergeometric parameters, let $\theta=z\,d/dz$ and
+The associated generalized hypergeometric function is a **5F4**. With $\theta=z\frac{d}{dz}$, write
 
 $$
-F(z)={}_5F_4\!\left(\begin{matrix}
+F(z)={}_5F_4\left(\begin{matrix}
 1/6,\ 1/3,\ 1/2,\ 2/3,\ 5/6\\
 1,\ 1,\ 1,\ 1
-\end{matrix}\,\middle|\,z\right).
+\end{matrix}\middle|z\right).
 $$
 
 The proposed evaluation is $(5418\theta^2+693\theta+29)F(-1/512000)=128\sqrt{5}/\pi^2$. The related $1/\pi$ series at the same argument uses the linear polynomial $5418n+263$.
@@ -91,6 +91,12 @@ python verify.py
 | [Proof bundle](Guillera-5418-proof.zip) | Original PDF, Markdown, LaTeX and both verification scripts | 原始证明稿与两份验证脚本 |
 | [Algebra](certificate.py) · [Intervals](verify.py) | Exact algebra and rigorous interval tests | 精确代数与严格区间验证 |
 | [Exploratory notes](experiments/second-pass.md) · [Elliptic projection](elliptic-projection.md) | Earlier searches and geometric restrictions | 早期搜索和几何限制 |
+
+## Search terms · 检索词
+
+**Guillera's 1/pi^2 conjecture** · Ramanujan–Guillera series · 5418n^2+693n+29 · (-1)^n/80^(3n) · 128 sqrt(5)/pi^2 · Dwork sextic fourfold · algebraic cycles · Picard–Fuchs equation · icosahedral symmetry
+
+**Guillera 猜想** · 拉马努金型级数 · 圆周率平方倒数 · 广义超几何函数 · Dwork 六次四维簇 · 代数循环 · 计算机辅助证明
 
 ## References · 题目出处
 

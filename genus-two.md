@@ -4,23 +4,23 @@
 
 令 $s$ 为变元。在 $U+V+W=w(1-w)$，$UVW=\mu=z/(1728s)$ 中取
 
-$$
+```math
           U=aT,\qquad V=b(1-T),\qquad W=\frac c{T(1-T)},\qquad abc=\mu.
-$$
+```
 
 这里 $a,b,c$ 是 $s$ 的代数函数。令 $h=a-b\ne0,\ R=(1/4-b)/h,\ e=c/h$。则
 
-$$
+```math
  108s\,e h(1-4Rh)(1+4(1-R)h)=z .
  \tag{1}
-$$
+```
 
 在略去非零常数平方因子后，所得双覆盖的方程为
 
-$$
+```math
  y^2=h T(T-1)P(T),\qquad
  P(T)=T^3-(1+R)T^2+RT-e .
-$$
+```
 
 以下假设分歧点 $0,1,\infty$ 及 $P$ 的三根互异。
 
@@ -34,53 +34,53 @@ $$
 
 写该对合为 $T\mapsto A+Q^2/(T-A)$，其中 $\infty$ 与 $A$ 配对，令 $Z=(T-A)/Q$。其余两对的 $Z$ 坐标分别互为倒数，和为 $X,Y$。因为原方程右端为五次多项式，变换后为
 
-$$
+```math
  hQ^5 Z(Z^2-XZ+1)(Z^2-YZ+1).
-$$
+```
 
 在 $v=Z+Z^{-1}$ 上的两个椭圆商即
 
-$$
+```math
        y_\pm^2=hQ^5(v\pm2)(v-X)(v-Y).
-$$
+```
 
 例如用原纵坐标乘 $(Z\pm1)/Z^2$ 得到此式。两个商的一阶微分张成亏格 2 曲线的一阶微分空间，故雅可比与二者的积同源。换 $Q$ 的符号可以交换两种情形，所以先取 $v-2$。写成 Legendre 形式
 
-$$
+```math
      Y_0^2=hK_0\,X_0(X_0-1)(X_0-\lambda),\qquad
      \lambda=(X-2)/(Y-2),\quad K_0=Q(Y-2).
  \tag{2}
-$$
+```
 
 这里忽略了平方因子。
 
 * **第一类**　$0\leftrightarrow\infty$，这与 $1\leftrightarrow\infty$ 通过 $T\mapsto1-T$ 等价。取 $A=0,Q=t$，则 1 与 $t^2$ 配对。另两根的积为 $t^2$，和为 $1/(1-t^2)$，因为三根满足 $1-\sum p_i+\sum_{i<j}p_ip_j=0$。得到
 
-$$
+```math
  R=\frac{t^2(2-t^2)}{1-t^2},\quad e=t^4,\quad
  X=t+1/t,\quad Y=\frac1{t(1-t^2)},\quad
  \lambda=-\frac{(t-1)^3(t+1)}{2t^3-2t+1}.
-$$
+```
 
 * **第二类**　$0\leftrightarrow1$。这时 $Q^2=A(A-1)$，其余两根的和记为 $t$，积为 $A(t-1)$。根的关系给出 $(1-2A)(1-t)=0$。因积非零，必有 $A=1/2$。故
 
-$$
+```math
  Q=\pm i/2,\quad R=t-1/2,\quad e=(t-1)/4,\quad
  X=0,\quad Y=(t-1)/Q .
-$$
+```
 
 * **第三类**　每个极点都与一根配对。设 $0\leftrightarrow B,\ 1\leftrightarrow C$，则 $Q^2=A(A-B),\ C=A(1-B)/(1-A)$。根的关系化为 $B=(1-A)(2A-1)/A$。于是
 
-$$
+```math
  A=-\frac{2t+3}{t^2-3},\quad Q=1+At,\quad
  R=A+B+C-1,\quad e=ABC,\quad
  X=(B-2A)/Q,\quad Y=(1+C-2A)/Q ,
-$$
+```
 
 
-$$
+```math
              \lambda=\frac{t(t+2)^3(t+3)^2}{(t+1)^2(2t+3)^3}.
-$$
+```
 
 这里用直线参数化了 $Q^2=3A^2-3A+1$，两种符号都包括在内。
 
@@ -113,24 +113,24 @@ $$
 
 在合成曲线上记 $b_0=\operatorname{ord}s$。刚才的选择保证 $a_1+b_0$ 为奇数。现在再加入 $h$。对第一类，由 (1) 的赋值可知 $\operatorname{ord}h<a_1$，否则左边正阶。因而
 
-$$
+```math
              3\operatorname{ord}h=2a_1-b_0 .
-$$
+```
 
 第二、三类则有 $\operatorname{ord}h<0$ 和
 
-$$
+```math
              3\operatorname{ord}h=-a_1-b_0 .
-$$
+```
 
 这里暂使用未归一化的扩张赋值。这些分支的额外分歧次数只能为 1 或 3，因为代入上式指定的首项阶数后，剩余方程为非零常数的立方根方程，三个根互异。由此改为整数赋值也不改变所需的奇偶性。
 
 在第一、二类，$\lambda$ 的极阶为零。在第三类，其极阶为 $2a_1$，总是偶数。由表中 $K_0$ 的阶数和上述 $h$ 的阶数，三类在最终整数赋值下都满足
 
-$$
+```math
        \operatorname{ord}(hK_0)-\max(0,-\operatorname{ord}\lambda)
                 \equiv a_1+b_0\equiv1\pmod2 .
-$$
+```
 
 Legendre 方程的 $c_4=16(1-\lambda+\lambda^2)$，二次扭曲把 $c_4$ 乘 $(hK_0)^2$。因此式 (2) 的 $c_4$ 阶数为 $2\bmod4$，而 $j$ 有极点，说明约化是加性潜乘性的。另一方面 $E_s$ 在 $s=0,1$ 的 $c_4$ 是单位，有乘性约化。两者不可能在该函数域上同源，因为乘性约化的局部单值是幺幂的，非平凡分歧二次扭曲后的特征值则为 $-1$。这就得到了矛盾。
 
